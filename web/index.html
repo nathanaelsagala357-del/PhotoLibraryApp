@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Album Manager</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar: Album List -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Albums</h2>
+                <button id="btn-create-album" class="btn-icon" title="New Album">+</button>
+            </div>
+            <ul id="album-list" class="album-list">
+                <!-- Album items populated by JS -->
+            </ul>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header for current album -->
+            <header class="main-header">
+                <h1 id="current-album-title">Select an Album</h1>
+                <div class="header-actions">
+                    <button id="btn-add-photo" class="btn-primary" style="display: none;">Add Photo</button>
+                </div>
+            </header>
+
+            <!-- Gallery Grid -->
+            <div id="gallery" class="gallery">
+                <!-- Photo items populated by JS -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="empty-state" class="empty-state">
+                <div class="empty-icon">📁</div>
+                <p>Welcome to Photo Album Manager. Select or create an album to get started.</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Photo Detail Modal (Polaroid View) -->
+    <div id="photo-modal" class="modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content polaroid-frame">
+            <button id="btn-close-modal" class="btn-close">&times;</button>
+            
+            <div class="polaroid-image-container">
+                <img id="modal-image" src="" alt="Photo">
+            </div>
+            
+            <div class="polaroid-details">
+                <h3 id="modal-title">Photo Title</h3>
+                <p id="modal-caption" class="caption-text">Caption goes here...</p>
+                <div id="modal-tags" class="tags-container">
+                    <!-- Tags -->
+                </div>
+            </div>
+
+            <div class="polaroid-actions">
+                <button id="btn-set-caption" class="btn-secondary">Set Caption</button>
+                <button id="btn-add-tag" class="btn-secondary">Add Tag</button>
+                <button id="btn-remove-photo" class="btn-danger">Delete</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

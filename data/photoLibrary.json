@@ -1,0 +1,57 @@
+{"albums": [
+    {
+        "name": "album1",
+        "photos": [
+            {
+                "filePath": "a",
+                "caption": "",
+                "title": "a",
+                "tags": []
+            },
+            {
+                "filePath": "/Users/nathanaelsagala/Documents/957296B1-B7AB-4298-A7F9-E96E3ECE9001.JPG",
+                "caption": "",
+                "title": "photo1",
+                "tags": [
+                    "sunny",
+                    "beach"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "album2",
+        "photos": [
+            {
+                "filePath": "b",
+                "caption": "",
+                "title": "b",
+                "tags": []
+            },
+            {
+                "filePath": "/Users/nathanaelsagala/Documents/IMG_0709.jpg",
+                "caption": "",
+                "title": "photo2",
+                "tags": [
+                    "win",
+                    "surabaya"
+                ]
+            },
+            {
+                "filePath": "/Users/nathanaelsagala/Documents/957296B1-B7AB-4298-A7F9-E96E3ECE9001.JPG",
+                "caption": "",
+                "title": "a",
+                "tags": []
+            }
+        ]
+    },
+    {
+        "name": "album3",
+        "photos": [{
+            "filePath": "c",
+            "caption": "",
+            "title": "c",
+            "tags": []
+        }]
+    }
+]}

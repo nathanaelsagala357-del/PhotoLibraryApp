@@ -1,0 +1,32 @@
+{
+  "albums": [
+    {
+      "name": "Vacation",
+      "photos": [
+        {
+          "title": "Beach Sunset",
+          "filePath": "images/beach.jpg",
+          "caption": "Summer 2025",
+          "tags": ["summer", "sunset"]
+        },
+        {
+          "title": "Mountain View",
+          "filePath": "images/mountain.png",
+          "caption": "",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "Campus",
+      "photos": [
+        {
+          "title": "UBC Clock Tower",
+          "filePath": "images/ubc.jpg",
+          "caption": "At noon",
+          "tags": ["campus"]
+        }
+      ]
+    }
+  ]
+}
